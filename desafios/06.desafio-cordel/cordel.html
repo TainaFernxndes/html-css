@@ -7,6 +7,11 @@
     <style>
 
         @import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&family=Sriracha&display=swap');
+        
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
 
         body {
             font-family: Arial, sans-serif;
@@ -14,6 +19,7 @@
             background-color: #f9f9f9;
             margin: 0;
         }
+
         header {
             background-color: black;
             color: white;
@@ -21,47 +27,63 @@
             padding: 33px 0px 10px 0px;
             text-align: center;            
         }
+
         header > p {
             margin: 0;
             font-size: 20px;
             padding-bottom: 20px;
         }
-        span::first-letter {
-            font-size: 56px;
-        }
+
         h1 {
-            font-size: 60px;
-            margin: 0;
+        text-transform: uppercase;
+        font-size: 8vw;
+        margin: 0;
         }
+
+        h1 span {
+            font-size: 1.3em;
+        
+        }
+
         a {
             color: white;
             text-decoration: none;
         }
+
         a:hover {
             text-decoration: underline;
         }
+
         main {
             font-family: 'Sriracha', cursive;
             margin: 20px;
             margin-bottom: 15px;
         }
+
         p {
-            font-size: 28px;
+            padding-top: 2vh;
+            padding-bottom: 2vh;
+            line-height: 1.6;
+            font-size: 3.2vw;
         }
+
         .joaninha {        
             background-image: url(imagens/background001.jpg);
             background-attachment: fixed;
             background-size: cover;
+            background-position: center;
             color: white;
             padding: 10px;
-            margin: 20px 0;
+            margin: 20px 0px;
         }
-        .joaninha p {
+
+        .joaninha > p {
             background-color: rgba(0, 0, 0, 0.5);
-            margin: 0px;
-            padding: 10px 0px;
-            font-size: 28px;
+            width: 50vw;
+            padding: 10px;
+            font-size: 3.2vw;
         }
+
         .carta {
             background-image: url(imagens/background002.jpg);
             background-attachment: fixed;
@@ -70,13 +92,22 @@
             padding: 10px;
             margin: 20px 0;
         }
+
+        .carta > p {
+            background-color: rgba(0, 0, 0, 0.5);
+            width: 50vw;
+            padding: 10px;
+            font-size: 3.2vw;
+        }
+
         footer {
             background-color: black;
             color: white;
             text-align: center;
-            padding: 0.1px 0px;
+            padding: 0px 0px;
         }
-        footer p {
+
+        footer > p {
             font-size: 18px;
         }
 
@@ -84,7 +115,10 @@
 </head>
 <body>
     <header>
-        <h1><span>CORDEL</span> <span>MODERNO</span></h1>
+        <h1>
+        <span>C</span>ordel
+        <span>M</span>oderno
+        </h1>
         <p>Por <a href="https://www.recantodasletras.com.br/poesias/3186743" target="_blank">Milton Duarte</a></p>
     </header>
 
